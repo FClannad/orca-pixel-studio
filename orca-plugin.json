@@ -2,10 +2,27 @@
   "manifestVersion": 2,
   "id": "pixel-studio",
   "name": "Pixel Studio",
+  "publisher": "fclannad",
   "version": "0.1.0",
   "description": "Watch Orca agents move between pixel desks, builds, the service bell and the cafe. Jump to the workspace that needs you.",
   "license": "MIT",
   "repository": "https://github.com/FClannad/orca-pixel-studio",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Pixel Studio's six anime pixel characters across the desk, build rack, service bell and cafe in a bright afternoon room"
+  },
+  "screenshots": [
+    {
+      "path": "images/cover.png",
+      "alt": "Six anime pixel characters gathered across four zones of the Pixel Studio room in afternoon light",
+      "caption": "The full studio view, from the work desks to the cafe."
+    },
+    {
+      "path": "images/night-workspace.png",
+      "alt": "Hana's Needs you workspace card open in the warmly lit Pixel Studio at night",
+      "caption": "Open a character card to see workspace details and act on alerts."
+    }
+  ],
   "engines": {
     "orca": ">=1.4.260"
   },
