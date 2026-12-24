@@ -3,9 +3,11 @@
   "id": "pixel-studio",
   "name": "Pixel Studio",
   "version": "0.1.0",
-  "description": "A sidebar panel and the worker that answers it.",
+  "description": "Watch Orca agents move between pixel desks, builds, the service bell and the cafe. Jump to the workspace that needs you.",
+  "license": "MIT",
+  "repository": "https://github.com/FClannad/orca-pixel-studio",
   "engines": {
-    "orca": ">=1.4.246"
+    "orca": ">=1.4.260"
   },
   "execution": "trusted-worker",
   "pluginApi": 1,
@@ -16,14 +18,21 @@
         "id": "pixel-studio",
         "title": "Pixel Studio",
         "icon": "blocks",
-        "entry": "src/panel.tsx",
-        "ui": "components"
+        "entry": "src/panel.html",
+        "ui": "html"
       }
+    ],
+    "events": [
+      { "on": "agent.status.changed" },
+      { "on": "workspace.changed" },
+      { "on": "workspace.created" },
+      { "on": "workspace.removed" }
     ]
   },
   "capabilities": [
-    {
-      "kind": "storage:own"
-    }
+    { "kind": "storage:own" },
+    { "kind": "workspace:read" },
+    { "kind": "agent:read" },
+    { "kind": "workspace:write" }
   ]
 }
